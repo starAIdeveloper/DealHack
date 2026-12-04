@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+private_media/
+staticfiles/
+*.sqlite3
+*.log
+*.dump
+*.bak
+*.sql
+*.key
